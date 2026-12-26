@@ -12,6 +12,7 @@
       "preview": "maps/mirage/mirage-preview.png",
       "dark": {
         "svg": "maps/mirage/mirage.svg",
+        "plainSvg": "maps/mirage/mirage-plain.svg",
         "png": {
           "1024": "maps/mirage/mirage-1024.png",
           "2048": "maps/mirage/mirage-2048.png"
@@ -19,6 +20,7 @@
       },
       "light": {
         "svg": "maps/mirage/mirage-light.svg",
+        "plainSvg": "maps/mirage/mirage-plain-light.svg",
         "png": {
           "1024": "maps/mirage/mirage-light-1024.png",
           "2048": "maps/mirage/mirage-light-2048.png"
@@ -39,6 +41,7 @@
       "preview": "maps/dust2/dust2-preview.png",
       "dark": {
         "svg": "maps/dust2/dust2.svg",
+        "plainSvg": "maps/dust2/dust2-plain.svg",
         "png": {
           "1024": "maps/dust2/dust2-1024.png",
           "2048": "maps/dust2/dust2-2048.png"
@@ -46,6 +49,7 @@
       },
       "light": {
         "svg": "maps/dust2/dust2-light.svg",
+        "plainSvg": "maps/dust2/dust2-plain-light.svg",
         "png": {
           "1024": "maps/dust2/dust2-light-1024.png",
           "2048": "maps/dust2/dust2-light-2048.png"
@@ -66,6 +70,7 @@
       "preview": "maps/anubis/anubis-preview.png",
       "dark": {
         "svg": "maps/anubis/anubis.svg",
+        "plainSvg": "maps/anubis/anubis-plain.svg",
         "png": {
           "1024": "maps/anubis/anubis-1024.png",
           "2048": "maps/anubis/anubis-2048.png"
@@ -73,6 +78,7 @@
       },
       "light": {
         "svg": "maps/anubis/anubis-light.svg",
+        "plainSvg": "maps/anubis/anubis-plain-light.svg",
         "png": {
           "1024": "maps/anubis/anubis-light-1024.png",
           "2048": "maps/anubis/anubis-light-2048.png"
@@ -93,6 +99,7 @@
       "preview": "maps/inferno/inferno-preview.png",
       "dark": {
         "svg": "maps/inferno/inferno.svg",
+        "plainSvg": "maps/inferno/inferno-plain.svg",
         "png": {
           "1024": "maps/inferno/inferno-1024.png",
           "2048": "maps/inferno/inferno-2048.png"
@@ -100,6 +107,7 @@
       },
       "light": {
         "svg": "maps/inferno/inferno-light.svg",
+        "plainSvg": "maps/inferno/inferno-plain-light.svg",
         "png": {
           "1024": "maps/inferno/inferno-light-1024.png",
           "2048": "maps/inferno/inferno-light-2048.png"
@@ -120,6 +128,7 @@
       "preview": "maps/ancient/ancient-preview.png",
       "dark": {
         "svg": "maps/ancient/ancient.svg",
+        "plainSvg": "maps/ancient/ancient-plain.svg",
         "png": {
           "1024": "maps/ancient/ancient-1024.png",
           "2048": "maps/ancient/ancient-2048.png"
@@ -127,6 +136,7 @@
       },
       "light": {
         "svg": "maps/ancient/ancient-light.svg",
+        "plainSvg": "maps/ancient/ancient-plain-light.svg",
         "png": {
           "1024": "maps/ancient/ancient-light-1024.png",
           "2048": "maps/ancient/ancient-light-2048.png"
@@ -143,11 +153,11 @@
       "scale": 7,
       "radarSize": 1024
     },
-    "note": "Upper level only; no lower-level drawing is included.",
     "files": {
       "preview": "maps/nuke/nuke-preview.png",
       "dark": {
         "svg": "maps/nuke/nuke.svg",
+        "plainSvg": "maps/nuke/nuke-plain.svg",
         "png": {
           "1024": "maps/nuke/nuke-1024.png",
           "2048": "maps/nuke/nuke-2048.png"
@@ -155,9 +165,33 @@
       },
       "light": {
         "svg": "maps/nuke/nuke-light.svg",
+        "plainSvg": "maps/nuke/nuke-plain-light.svg",
         "png": {
           "1024": "maps/nuke/nuke-light-1024.png",
           "2048": "maps/nuke/nuke-light-2048.png"
+        }
+      }
+    },
+    "lower": {
+      "note": "Use this drawing for players whose feet are below z -495. Same calibration.",
+      "belowZ": -495,
+      "files": {
+        "preview": "maps/nuke/nuke-lower-preview.png",
+        "dark": {
+          "svg": "maps/nuke/nuke-lower.svg",
+          "plainSvg": "maps/nuke/nuke-lower-plain.svg",
+          "png": {
+            "1024": "maps/nuke/nuke-lower-1024.png",
+            "2048": "maps/nuke/nuke-lower-2048.png"
+          }
+        },
+        "light": {
+          "svg": "maps/nuke/nuke-lower-light.svg",
+          "plainSvg": "maps/nuke/nuke-lower-plain-light.svg",
+          "png": {
+            "1024": "maps/nuke/nuke-lower-light-1024.png",
+            "2048": "maps/nuke/nuke-lower-light-2048.png"
+          }
         }
       }
     }
@@ -175,6 +209,7 @@
       "preview": "maps/cache/cache-preview.png",
       "dark": {
         "svg": "maps/cache/cache.svg",
+        "plainSvg": "maps/cache/cache-plain.svg",
         "png": {
           "1024": "maps/cache/cache-1024.png",
           "2048": "maps/cache/cache-2048.png"
@@ -182,6 +217,7 @@
       },
       "light": {
         "svg": "maps/cache/cache-light.svg",
+        "plainSvg": "maps/cache/cache-plain-light.svg",
         "png": {
           "1024": "maps/cache/cache-light-1024.png",
           "2048": "maps/cache/cache-light-2048.png"
@@ -202,6 +238,7 @@
       "preview": "maps/cobblestone/cobblestone-preview.png",
       "dark": {
         "svg": "maps/cobblestone/cobblestone.svg",
+        "plainSvg": "maps/cobblestone/cobblestone-plain.svg",
         "png": {
           "1024": "maps/cobblestone/cobblestone-1024.png",
           "2048": "maps/cobblestone/cobblestone-2048.png"
@@ -209,6 +246,7 @@
       },
       "light": {
         "svg": "maps/cobblestone/cobblestone-light.svg",
+        "plainSvg": "maps/cobblestone/cobblestone-plain-light.svg",
         "png": {
           "1024": "maps/cobblestone/cobblestone-light-1024.png",
           "2048": "maps/cobblestone/cobblestone-light-2048.png"
