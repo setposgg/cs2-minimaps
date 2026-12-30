@@ -281,5 +281,112 @@
         }
       }
     }
+  },
+  "train": {
+    "name": "Train",
+    "calibration": {
+      "posX": -2308,
+      "posY": 2078,
+      "scale": 4.082077,
+      "radarSize": 1024
+    },
+    "files": {
+      "preview": "maps/train/train-preview.png",
+      "dark": {
+        "svg": "maps/train/train.svg",
+        "plainSvg": "maps/train/train-plain.svg",
+        "png": {
+          "1024": "maps/train/train-1024.png",
+          "2048": "maps/train/train-2048.png"
+        }
+      },
+      "light": {
+        "svg": "maps/train/train-light.svg",
+        "plainSvg": "maps/train/train-plain-light.svg",
+        "png": {
+          "1024": "maps/train/train-light-1024.png",
+          "2048": "maps/train/train-light-2048.png"
+        }
+      }
+    },
+    "lower": {
+      "note": "Use this drawing for players whose feet are below z -50. Same calibration.",
+      "belowZ": -50,
+      "files": {
+        "preview": "maps/train/train-lower-preview.png",
+        "dark": {
+          "svg": "maps/train/train-lower.svg",
+          "plainSvg": "maps/train/train-lower-plain.svg",
+          "png": {
+            "1024": "maps/train/train-lower-1024.png",
+            "2048": "maps/train/train-lower-2048.png"
+          }
+        },
+        "light": {
+          "svg": "maps/train/train-lower-light.svg",
+          "plainSvg": "maps/train/train-lower-plain-light.svg",
+          "png": {
+            "1024": "maps/train/train-lower-light-1024.png",
+            "2048": "maps/train/train-lower-light-2048.png"
+          }
+        }
+      }
+    }
+  },
+  "office": {
+    "name": "Office",
+    "calibration": {
+      "posX": -1838,
+      "posY": 1858,
+      "scale": 4.1,
+      "radarSize": 1024
+    },
+    "files": {
+      "preview": "maps/office/office-preview.png",
+      "dark": {
+        "svg": "maps/office/office.svg",
+        "plainSvg": "maps/office/office-plain.svg",
+        "png": {
+          "1024": "maps/office/office-1024.png",
+          "2048": "maps/office/office-2048.png"
+        }
+      },
+      "light": {
+        "svg": "maps/office/office-light.svg",
+        "plainSvg": "maps/office/office-plain-light.svg",
+        "png": {
+          "1024": "maps/office/office-light-1024.png",
+          "2048": "maps/office/office-light-2048.png"
+        }
+      }
+    }
+  },
+  "italy": {
+    "name": "Italy",
+    "calibration": {
+      "posX": -2647,
+      "posY": 2592,
+      "scale": 4.6,
+      "radarSize": 1024
+    },
+    "files": {
+      "preview": "maps/italy/italy-preview.png",
+      "dark": {
+        "svg": "maps/italy/italy.svg",
+        "plainSvg": "maps/italy/italy-plain.svg",
+        "png": {
+          "1024": "maps/italy/italy-1024.png",
+          "2048": "maps/italy/italy-2048.png"
+        }
+      },
+      "light": {
+        "svg": "maps/italy/italy-light.svg",
+        "plainSvg": "maps/italy/italy-plain-light.svg",
+        "png": {
+          "1024": "maps/italy/italy-light-1024.png",
+          "2048": "maps/italy/italy-light-2048.png"
+        }
+      }
+    }
   }
 }
