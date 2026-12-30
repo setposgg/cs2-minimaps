@@ -1,11 +1,11 @@
 # CS2 minimaps
 
 All eight maps we use on [setpos.gg](https://setpos.gg), redrawn from zero, plus Overpass,
-Train, Office and Italy. Nuke and Train get both floors.
+Train, Office, Italy and Vertigo. Nuke, Train and Vertigo get both floors.
 Dark and light, SVG and PNG, free for whatever you want: demo viewer, stats site, overlay, guide.
 
 <!-- generated:preview -->
-![All 12 CS2 minimaps in the dark version](preview.png)
+![All 13 CS2 minimaps in the dark version](preview.png)
 <!-- /generated:preview -->
 
 [Download](#maps-and-downloads) · [Put a player on the map](#place-a-world-position-on-the-map) · [Credit](#credit)
@@ -51,7 +51,9 @@ gap between the tracks and the walls is half a player, because a position is the
 
 If a track runs through a wall, the map is wrong and gets fixed. Right now about 99.98% of the
 positions are fine to within one pixel. The rest is mostly people standing on the roof at Cache mid.
-We don't have recorded matches of Office and Italy yet, so those two went without this step.
+Overpass, Train, Office, Italy and Vertigo got the same check with public matches from the
+[CS2CD dataset](https://huggingface.co/datasets/CS2CD/CS2CD.Counter-Strike_2_Cheat_Detection) (CC BY 4.0),
+more than 99.8% fine there.
 
 ### 4. Measure the boxes
 
@@ -74,10 +76,11 @@ should. Inferno B: yellow is walls, blue is boxes, orange is stairs.
 - Thick line: wall. Its inner edge is the exact spot where you stop.
 - Lighter floor: higher. Warm grey is outside, cool grey is under a roof.
 - Thin line with a shadow on one side: a ledge you have to jump.
+- Thin line with little ticks (Vertigo): no wall there, you fall off the map.
 - Striped area: two routes on top of each other.
 - Red is a bomb site, blue is CT spawn, yellow is T spawn, teal is water.
 - Office and Italy: green is the rescue zone, the small green person is where a hostage can be.
-- Tiny arrows on Nuke and Train: the way goes on on the other floor.
+- Tiny arrows on Nuke, Train and Vertigo: the way goes on on the other floor.
 
 Tiny stuff is left out on purpose: kerbs, decoration, dents nobody fits in.
 
@@ -112,10 +115,12 @@ paint your own stuff on it.
 | Train (lower) | <img src="maps/train/train-lower-preview.png" width="224" alt="Train (lower) minimap in dark and light colours"> | [SVG](maps/train/train-lower.svg) · [plain SVG](maps/train/train-lower-plain.svg) · [1024 PNG](maps/train/train-lower-1024.png) · [2048 PNG](maps/train/train-lower-2048.png) | [SVG](maps/train/train-lower-light.svg) · [plain SVG](maps/train/train-lower-plain-light.svg) · [1024 PNG](maps/train/train-lower-light-1024.png) · [2048 PNG](maps/train/train-lower-light-2048.png) |
 | Office | <img src="maps/office/office-preview.png" width="224" alt="Office minimap in dark and light colours"> | [SVG](maps/office/office.svg) · [plain SVG](maps/office/office-plain.svg) · [1024 PNG](maps/office/office-1024.png) · [2048 PNG](maps/office/office-2048.png) | [SVG](maps/office/office-light.svg) · [plain SVG](maps/office/office-plain-light.svg) · [1024 PNG](maps/office/office-light-1024.png) · [2048 PNG](maps/office/office-light-2048.png) |
 | Italy | <img src="maps/italy/italy-preview.png" width="224" alt="Italy minimap in dark and light colours"> | [SVG](maps/italy/italy.svg) · [plain SVG](maps/italy/italy-plain.svg) · [1024 PNG](maps/italy/italy-1024.png) · [2048 PNG](maps/italy/italy-2048.png) | [SVG](maps/italy/italy-light.svg) · [plain SVG](maps/italy/italy-plain-light.svg) · [1024 PNG](maps/italy/italy-light-1024.png) · [2048 PNG](maps/italy/italy-light-2048.png) |
+| Vertigo (upper) | <img src="maps/vertigo/vertigo-preview.png" width="224" alt="Vertigo (upper) minimap in dark and light colours"> | [SVG](maps/vertigo/vertigo.svg) · [plain SVG](maps/vertigo/vertigo-plain.svg) · [1024 PNG](maps/vertigo/vertigo-1024.png) · [2048 PNG](maps/vertigo/vertigo-2048.png) | [SVG](maps/vertigo/vertigo-light.svg) · [plain SVG](maps/vertigo/vertigo-plain-light.svg) · [1024 PNG](maps/vertigo/vertigo-light-1024.png) · [2048 PNG](maps/vertigo/vertigo-light-2048.png) |
+| Vertigo (lower) | <img src="maps/vertigo/vertigo-lower-preview.png" width="224" alt="Vertigo (lower) minimap in dark and light colours"> | [SVG](maps/vertigo/vertigo-lower.svg) · [plain SVG](maps/vertigo/vertigo-lower-plain.svg) · [1024 PNG](maps/vertigo/vertigo-lower-1024.png) · [2048 PNG](maps/vertigo/vertigo-lower-2048.png) | [SVG](maps/vertigo/vertigo-lower-light.svg) · [plain SVG](maps/vertigo/vertigo-lower-plain-light.svg) · [1024 PNG](maps/vertigo/vertigo-lower-light-1024.png) · [2048 PNG](maps/vertigo/vertigo-lower-light-2048.png) |
 <!-- /generated:maps -->
 
 [maps.json](maps.json) has each map's display name, calibration and relative file paths.
-Its keys are the map slugs, such as `mirage` and `dust2`. The lower floors are under `nuke.lower` and `train.lower`.
+Its keys are the map slugs, such as `mirage` and `dust2`. The lower floors are under `nuke.lower`, `train.lower` and `vertigo.lower`.
 
 ## Place a world position on the map
 
@@ -132,8 +137,9 @@ For an image displayed at `width × height`, place the point at
 `(u * width / radarSize, v * height / radarSize)`, relative to the image's top-left
 corner. Keep the full square image when placing markers; cropping adds another offset.
 The same formula works for the 2048 px PNGs by setting width and height to 2048.
-Z only matters on Nuke and Train: when a player's feet are below z -495 on Nuke
-(`nuke.lower.belowZ`) or below z -50 on Train (`train.lower.belowZ`), use the lower drawing.
+Z only matters on Nuke, Train and Vertigo: when a player's feet are below z -495 on Nuke
+(`nuke.lower.belowZ`), z -50 on Train (`train.lower.belowZ`) or z 11700 on Vertigo
+(`vertigo.lower.belowZ`), use the lower drawing.
 Both floors share the same calibration.
 
 JavaScript (after loading `maps.json`):

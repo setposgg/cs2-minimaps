@@ -388,5 +388,56 @@
         }
       }
     }
+  },
+  "vertigo": {
+    "name": "Vertigo",
+    "calibration": {
+      "posX": -3168,
+      "posY": 1762,
+      "scale": 4,
+      "radarSize": 1024
+    },
+    "files": {
+      "preview": "maps/vertigo/vertigo-preview.png",
+      "dark": {
+        "svg": "maps/vertigo/vertigo.svg",
+        "plainSvg": "maps/vertigo/vertigo-plain.svg",
+        "png": {
+          "1024": "maps/vertigo/vertigo-1024.png",
+          "2048": "maps/vertigo/vertigo-2048.png"
+        }
+      },
+      "light": {
+        "svg": "maps/vertigo/vertigo-light.svg",
+        "plainSvg": "maps/vertigo/vertigo-plain-light.svg",
+        "png": {
+          "1024": "maps/vertigo/vertigo-light-1024.png",
+          "2048": "maps/vertigo/vertigo-light-2048.png"
+        }
+      }
+    },
+    "lower": {
+      "note": "Use this drawing for players whose feet are below z 11700. Same calibration.",
+      "belowZ": 11700,
+      "files": {
+        "preview": "maps/vertigo/vertigo-lower-preview.png",
+        "dark": {
+          "svg": "maps/vertigo/vertigo-lower.svg",
+          "plainSvg": "maps/vertigo/vertigo-lower-plain.svg",
+          "png": {
+            "1024": "maps/vertigo/vertigo-lower-1024.png",
+            "2048": "maps/vertigo/vertigo-lower-2048.png"
+          }
+        },
+        "light": {
+          "svg": "maps/vertigo/vertigo-lower-light.svg",
+          "plainSvg": "maps/vertigo/vertigo-lower-plain-light.svg",
+          "png": {
+            "1024": "maps/vertigo/vertigo-lower-light-1024.png",
+            "2048": "maps/vertigo/vertigo-lower-light-2048.png"
+          }
+        }
+      }
+    }
   }
 }
