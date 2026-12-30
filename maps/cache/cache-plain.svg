@@ -44,7 +44,6 @@
 <path d="M401.3 218.9L401.3 228.1A9.2 9.2 0 0 0 410.5 218.9" stroke="#9ea0a5" stroke-width=".9" stroke-opacity=".9"/>
 <path d="" fill="#000" fill-opacity="0.3" fill-rule="evenodd"/>
 <path d="M246.5 693.4L246.6 693L246.6 680.1L236.9 677.8L233.9 690.4Z" fill-rule="evenodd" fill="#7a7e87" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
-<path d="M454.8 342.4L454.8 335.2L466 333.6L466.7 340.7Z" fill-rule="evenodd" fill="#7a7e87" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
 <path d="M269.7 679.1L277.2 672.4L281.6 677.2L274.1 683.9Z" fill-rule="evenodd" fill="#7a7e87" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
 <path d="M273.7 676L277.6 680.3" stroke="#d6d9de" stroke-width=".9"/>
 <path d="M116 416.6L126 416.6L126 446.7L116 446.7Z" fill-rule="evenodd" fill="#7a7e87" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
@@ -110,7 +109,9 @@
 <path d="M296.6 845.7L303 845.7L303 854.6L296.6 854.6Z" fill-rule="evenodd" fill="#7a7e87" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
 <path d="M199.8 415.3L199.8 444.6L201.4 444.6L201.4 415.3Z" fill="#d6d9de" fill-rule="evenodd"/>
 <path d="M856.5 521.7L877.9 521.7L877.9 525.3L856.5 525.3Z" fill-rule="evenodd" fill="#7a7e87" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
+<path d="M454.8 341L466.5 341L466.5 355.8L454.8 355.8Z" fill-rule="evenodd" fill="#7a7e87" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
 <path d="M180.1 699L164.8 699L164.8 691.2L178.7 689.2Z" fill-rule="evenodd" fill="#94989f" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
+<path d="M454.8 342.4L454.8 335.2L466 333.6L466.7 340.7Z" fill-rule="evenodd" fill="#94989f" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
 <path d="M164.8 699L187.4 699L187.4 729.2L164.8 729.2Z" fill-rule="evenodd" fill="#94989f" stroke="#d6d9de" stroke-width="1.0" stroke-linejoin="round"/>
 <path d="M165.2 706.5L187 706.5" stroke="#d6d9de" stroke-width=".9"/>
 <path d="M165.2 721.4L187 721.4" stroke="#d6d9de" stroke-width=".9"/>
