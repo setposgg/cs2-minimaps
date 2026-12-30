@@ -253,5 +253,33 @@
         }
       }
     }
+  },
+  "overpass": {
+    "name": "Overpass",
+    "calibration": {
+      "posX": -4831,
+      "posY": 1781,
+      "scale": 5.2,
+      "radarSize": 1024
+    },
+    "files": {
+      "preview": "maps/overpass/overpass-preview.png",
+      "dark": {
+        "svg": "maps/overpass/overpass.svg",
+        "plainSvg": "maps/overpass/overpass-plain.svg",
+        "png": {
+          "1024": "maps/overpass/overpass-1024.png",
+          "2048": "maps/overpass/overpass-2048.png"
+        }
+      },
+      "light": {
+        "svg": "maps/overpass/overpass-light.svg",
+        "plainSvg": "maps/overpass/overpass-plain-light.svg",
+        "png": {
+          "1024": "maps/overpass/overpass-light-1024.png",
+          "2048": "maps/overpass/overpass-light-2048.png"
+        }
+      }
+    }
   }
 }

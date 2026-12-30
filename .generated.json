@@ -81,5 +81,14 @@
 	"maps/nuke/nuke-plain.svg",
 	"maps/nuke/nuke-preview.png",
 	"maps/nuke/nuke.svg",
+	"maps/overpass/overpass-1024.png",
+	"maps/overpass/overpass-2048.png",
+	"maps/overpass/overpass-light-1024.png",
+	"maps/overpass/overpass-light-2048.png",
+	"maps/overpass/overpass-light.svg",
+	"maps/overpass/overpass-plain-light.svg",
+	"maps/overpass/overpass-plain.svg",
+	"maps/overpass/overpass-preview.png",
+	"maps/overpass/overpass.svg",
 	"preview.png"
 ]
